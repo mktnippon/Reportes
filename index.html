@@ -42,6 +42,33 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
 @media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.three{grid-template-columns:1fr}.hero{align-items:flex-start;flex-direction:column}.top{padding:16px 20px}}
 @media(max-width:480px){.kpis{gap:9px}.card{padding:14px}.kpi-value{font-size:25px}.topright{font-size:10px}}
 @media print{body{background:#fff}.top{print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap{margin:15px auto}.actions{display:none}.card{box-shadow:none;break-inside:avoid}.two,.three{break-inside:avoid}}
+
+/* Financial summary */
+.finance-card{padding:20px}
+.finance-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.finance-total{background:#15171b;color:#fff;border-radius:11px;padding:16px 17px;margin-bottom:13px;display:flex;flex-direction:column;gap:2px}
+.finance-total span{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#c5c8ce;font-weight:750}
+.finance-total strong{font-size:clamp(27px,3vw,35px);letter-spacing:-1px;line-height:1.2}
+.finance-total small{font-size:11px;color:#c5c8ce;margin-top:4px}
+.client-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.client-box{border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}
+.client-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
+.client-top b{font-size:13px}.client-top span{font-size:10px;color:var(--green);background:#eaf6ef;border-radius:20px;padding:3px 7px;font-weight:800}
+.client-line{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:8px 0;border-bottom:1px solid #f0f1f3;font-size:12px}
+.client-line b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.client-line small{display:block;color:var(--muted);font-size:10px;margin-top:2px}
+.client-total{display:flex;justify-content:space-between;gap:8px;padding-top:10px;font-size:11px;font-weight:800}
+.client-total strong{font-size:14px;white-space:nowrap}
+.cost-heading{display:flex;justify-content:space-between;align-items:center;margin:17px 0 5px}
+.cost-heading h3{font-size:13px;margin:0}.cost-heading span{font-size:10px;color:var(--muted)}
+.cost-list{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2px 0}
+.cost-total{display:flex;justify-content:space-between;gap:8px;padding:10px 0 8px;font-size:12px;font-weight:850}
+.cost-total strong{font-size:15px;white-space:nowrap}
+.difference-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 12px;margin-top:12px;border-radius:9px;background:#f5f6f8;font-size:11px;font-weight:800}
+.difference-row strong{font-size:17px;white-space:nowrap}
+.finance-disclaimer{font-size:10px;line-height:1.5;color:var(--muted);margin:9px 1px 0}
+@media(max-width:480px){.client-grid{grid-template-columns:1fr}.finance-card{padding:14px}.finance-heading{align-items:flex-start}.difference-row{align-items:flex-start;flex-direction:column;gap:4px}}
+
 </style>
 </head>
 <body>
@@ -165,27 +192,38 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
       <div class="rowline"><span>No respondieron</span><b>2 · 2,94%</b></div><div class="track"><div class="fill gray" style="width:2.94%"></div></div>
       <p class="muted" style="font-size:11px;margin-top:14px">Porcentajes calculados sobre las 68 consultas que no concretaron.</p>
     </article>
-    <article class="card">
-      <h2 class="section-title">Facturación por cliente</h2>
-      <table><tbody>
-        <tr><td>Servicios concretados</td><td>2</td></tr>
-        <tr><td>Clientes nuevos</td><td>2 (100%)</td></tr>
-        <tr><td>Cliente 1 · Pastillas</td><td>₡68.625</td></tr>
-        <tr><td>Cliente 1 · Mano de obra</td><td>₡71.000</td></tr>
-        <tr class="total"><td>Total factura cliente 1</td><td>₡139.625</td></tr>
-        <tr><td>Cliente 2 · Pastillas</td><td>₡65.250</td></tr>
-        <tr><td>Cliente 2 · Mano de obra</td><td>₡71.000</td></tr>
-        <tr class="total"><td>Total factura cliente 2</td><td>₡136.250</td></tr>
-        <tr class="total"><td>Facturación total (2 clientes)</td><td>₡275.875</td></tr>
-      </tbody></table>
-      <h3 style="font-size:13px;margin:18px 0 8px">Gasto de compra de pastillas</h3>
-      <table><tbody>
-        <tr><td>Compra 1 (₡22.750 + ₡20.750)</td><td>₡43.500</td></tr>
-        <tr><td>Compra 2 (₡25.750 + ₡20.000)</td><td>₡45.750</td></tr>
-        <tr class="total"><td>Gasto total de compra</td><td>₡89.250</td></tr>
-        <tr class="total"><td>Facturación menos compra de pastillas</td><td>₡186.625</td></tr>
-      </tbody></table>
-      <div class="insight">La facturación total de ambos clientes fue de ₡275.875, incluyendo ₡142.000 de mano de obra. La compra de pastillas representó ₡89.250. La diferencia de ₡186.625 es facturación menos costo de compra de pastillas; no representa utilidad neta, ya que no contempla el costo interno de mano de obra ni otros gastos.</div>
+    <article class="card finance-card">
+      <div class="finance-heading">
+        <div><div class="eyebrow">Resultado comercial</div><h2 class="section-title" style="margin:3px 0 0">Facturación por cliente</h2></div>
+        <span class="tag">2 clientes nuevos</span>
+      </div>
+      <div class="finance-total">
+        <span>Facturación total</span>
+        <strong>₡275.875</strong>
+        <small>2 servicios concretados · 100% clientes nuevos</small>
+      </div>
+      <div class="client-grid">
+        <div class="client-box">
+          <div class="client-top"><b>Cliente 1</b><span>Nuevo</span></div>
+          <div class="client-line"><span>Pastillas</span><b>₡68.625</b></div>
+          <div class="client-line"><span>Mano de obra</span><b>₡71.000</b></div>
+          <div class="client-total"><span>Total factura</span><strong>₡139.625</strong></div>
+        </div>
+        <div class="client-box">
+          <div class="client-top"><b>Cliente 2</b><span>Nuevo</span></div>
+          <div class="client-line"><span>Pastillas</span><b>₡65.250</b></div>
+          <div class="client-line"><span>Mano de obra</span><b>₡71.000</b></div>
+          <div class="client-total"><span>Total factura</span><strong>₡136.250</strong></div>
+        </div>
+      </div>
+      <div class="cost-heading"><h3>Compra de pastillas</h3><span>Costo registrado</span></div>
+      <div class="cost-list">
+        <div class="client-line"><span>Compra 1 <small>₡22.750 + ₡20.750</small></span><b>₡43.500</b></div>
+        <div class="client-line"><span>Compra 2 <small>₡25.750 + ₡20.000</small></span><b>₡45.750</b></div>
+        <div class="cost-total"><span>Gasto total de compra</span><strong>₡89.250</strong></div>
+      </div>
+      <div class="difference-row"><span>Facturación menos compra de pastillas</span><strong>₡186.625</strong></div>
+      <p class="finance-disclaimer">Esta diferencia no representa utilidad neta. Es la facturación total menos el costo de compra de las pastillas; no contempla el costo interno de mano de obra ni otros gastos operativos.</p>
     </article>
   </section>
 
