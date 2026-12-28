@@ -23,7 +23,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
 .upload-status{font-size:12px;color:var(--muted);margin-top:8px}
 @media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.three{grid-template-columns:1fr}.hero{align-items:flex-start;flex-direction:column}.top{padding:16px 20px}}
 @media(max-width:480px){.kpis{gap:9px}.card{padding:14px}.kpi-value{font-size:25px}.topright{font-size:10px}}
-@media print{body{background:#fff}.top{print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap{margin:15px auto}.actions,.notice .dismiss{display:none}.card{box-shadow:none;break-inside:avoid}.two,.three{break-inside:avoid}}
+@media print{body{background:#fff}.top{print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap{margin:15px auto}.actions{display:none}.card{box-shadow:none;break-inside:avoid}.two,.three{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -39,7 +39,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
       <button class="secondary" onclick="window.print()">Imprimir / Guardar PDF</button>
     </div>
   </section>
-  <div class="notice"><strong>Nota de actualización:</strong> este dashboard contiene los datos iniciales confirmados. Para actualizarlo, cargá un Excel o CSV con columnas <b>Indicador</b> y <b>Valor</b>, o un JSON con los mismos nombres de campo. PDF y Word se aceptan para lectura de texto, pero para actualización automática se recomienda la plantilla Excel/CSV. <span id="uploadStatus" class="upload-status"></span></div>
+
 
   <section class="grid kpis">
     <article class="card"><div class="accent"></div><div class="kpi-label">Conversaciones iniciadas</div><div class="kpi-value" id="conversations">118</div><div class="kpi-note">Registro de Meta Ads</div></article>
@@ -98,11 +98,18 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
       <table><tbody>
         <tr><td>Servicios concretados</td><td>2</td></tr>
         <tr><td>Clientes nuevos</td><td>2 (100%)</td></tr>
-        <tr><td>Cliente 1 · Monto pagado</td><td>₡68.625</td></tr>
-        <tr><td>Cliente 2 · Monto pagado</td><td>₡65.250</td></tr>
-        <tr class="total"><td>Total pagado por pastillas</td><td>₡133.875</td></tr>
+        <tr><td>Monto total pagado por cliente 1</td><td>₡68.625</td></tr>
+        <tr><td>Monto total pagado por cliente 2</td><td>₡65.250</td></tr>
+        <tr class="total"><td>Total recibido de clientes</td><td>₡133.875</td></tr>
       </tbody></table>
-      <div class="insight">La campaña incorporó dos clientes nuevos. Los montos reportados por la venta de pastillas suman ₡133.875.</div>
+      <h3 style="font-size:13px;margin:18px 0 8px">Gasto de compra de pastillas</h3>
+      <table><tbody>
+        <tr><td>Compra 1 (₡22.750 + ₡20.750)</td><td>₡43.500</td></tr>
+        <tr><td>Compra 2 (₡25.750 + ₡20.000)</td><td>₡45.750</td></tr>
+        <tr class="total"><td>Gasto total de compra</td><td>₡89.250</td></tr>
+        <tr class="total"><td>Diferencia bruta (ventas - compra)</td><td>₡44.625</td></tr>
+      </tbody></table>
+      <div class="insight">Los clientes pagaron ₡133.875 en total. La compra de las pastillas representó ₡89.250, dejando una diferencia bruta de ₡44.625 antes de otros costos operativos.</div>
     </article>
   </section>
 
