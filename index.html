@@ -13,14 +13,32 @@
 .topright{text-align:right;font-size:12px;color:#c7c7c7}.topright strong{display:block;color:#fff;font-size:14px}
 .wrap{max-width:1180px;margin:28px auto;padding:0 20px 50px}
 .hero{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:22px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;color:var(--red);font-weight:800}.hero h1{font-size:clamp(26px,4vw,38px);line-height:1.12;margin:5px 0 8px;letter-spacing:-1.2px}.sub{color:var(--muted);margin:0}.actions{display:flex;gap:8px;flex-wrap:wrap}
-button,.filelabel{border:0;border-radius:8px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer}.primary{background:var(--red);color:#fff}.secondary{background:#fff;border:1px solid var(--line);color:#24272c}.filelabel{background:#fff;border:1px solid var(--line);display:inline-flex;align-items:center;gap:7px}.filelabel input{display:none}
-.notice{background:#fff8e9;border:1px solid #f1dfb8;border-radius:10px;padding:12px 15px;color:#684c1c;font-size:13px;margin:0 0 18px}
+button,.filelabel{border:0;border-radius:8px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer}.primary{background:var(--red);color:#fff}.secondary{background:#fff;border:1px solid var(--line);color:#24272c}
 .grid{display:grid;gap:14px}.kpis{grid-template-columns:repeat(4,1fr);margin-bottom:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:18px;box-shadow:0 2px 8px #1b253008}.kpi-label{color:var(--muted);font-size:12px;font-weight:700}.kpi-value{font-size:30px;font-weight:850;letter-spacing:-1px;margin:5px 0 1px}.kpi-note{font-size:11px;color:var(--muted)}.accent{height:3px;width:30px;background:var(--red);border-radius:4px;margin-bottom:12px}
 .two{grid-template-columns:1.05fr .95fr;margin-bottom:16px}.three{grid-template-columns:repeat(3,1fr);margin-bottom:16px}.section-title{font-size:16px;font-weight:850;margin:0 0 14px}.muted{color:var(--muted)}.rowline{display:flex;justify-content:space-between;gap:12px;margin:12px 0 6px;font-size:13px}.track{height:10px;background:#edf0f3;border-radius:20px;overflow:hidden}.fill{height:100%;border-radius:20px;background:var(--red)}.fill.green{background:var(--green)}.fill.blue{background:var(--blue)}.fill.gray{background:#9aa2ad}.fill.amber{background:#d69a2d}
 table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px;padding:9px 8px;border-bottom:1px solid var(--line)}td{padding:11px 8px;border-bottom:1px solid #f0f1f3}td:last-child,th:last-child{text-align:right;font-weight:750}.total td{font-weight:850;border-top:1px solid var(--line);border-bottom:0}
 .bigmoney{font-size:34px;font-weight:900;letter-spacing:-1px}.tag{display:inline-block;background:#fcebed;color:#b21d25;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:800}.insight{border-left:3px solid var(--red);padding:2px 0 2px 13px;margin:12px 0;color:#333;font-size:13px}
 .footer{border-top:1px solid var(--line);padding-top:15px;margin-top:20px;color:#8a9099;font-size:11px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.upload-status{font-size:12px;color:var(--muted);margin-top:8px}
+
+/* Executive dashboard visual layer */
+.chart-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin:0 0 16px}
+.chart-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px;box-shadow:0 3px 14px #11182708;min-width:0}
+.chart-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:15px}
+.chart-head h2{font-size:15px;margin:0;font-weight:850}.chart-sub{font-size:11px;color:var(--muted);margin-top:3px}
+.chart-pill{font-size:10px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;border-radius:30px;background:#f4f5f7;padding:5px 8px;color:#626a75;white-space:nowrap}
+.donut-wrap{display:flex;align-items:center;gap:22px;justify-content:center;padding:5px 0 9px}
+.donut{width:164px;height:164px;border-radius:50%;position:relative;flex:0 0 164px;background:conic-gradient(var(--red) 0 91.18%,#e5a83b 91.18% 97.06%,#aab1ba 97.06% 100%)}
+.donut:after{content:'';position:absolute;inset:22px;background:#fff;border-radius:50%}
+.donut-center{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;flex-direction:column}.donut-center strong{font-size:27px;line-height:1}.donut-center span{font-size:10px;color:var(--muted);margin-top:5px}
+.legend{display:grid;gap:11px;min-width:0}.legend-item{display:grid;grid-template-columns:9px 1fr auto;gap:8px;align-items:center;font-size:12px}.dot{height:9px;width:9px;border-radius:3px}.legend-item b{font-size:12px}
+.bar-chart{display:grid;gap:14px}.bar-item{display:grid;grid-template-columns:120px 1fr 54px;gap:10px;align-items:center;font-size:12px}.bar-track{height:12px;background:#f0f1f3;border-radius:20px;overflow:hidden}.bar-fill{height:100%;border-radius:20px;background:var(--red)}.bar-fill.dark{background:#262a31}.bar-fill.blue{background:#536f9f}.bar-fill.gray{background:#aeb5bf}.bar-item strong{text-align:right;font-size:12px;font-variant-numeric:tabular-nums}
+.funnel{display:grid;gap:9px}.funnel-row{display:grid;grid-template-columns:145px 1fr 78px;gap:10px;align-items:center;font-size:12px}.funnel-track{height:18px;background:#f0f1f3;border-radius:5px;overflow:hidden}.funnel-fill{height:100%;background:linear-gradient(90deg,#e31b23,#f16a70);border-radius:5px}.funnel-row strong{text-align:right;font-size:12px}
+.revenue-stack{height:25px;border-radius:7px;overflow:hidden;display:flex;background:#eee;margin:15px 0 12px}.revenue-stack span:first-child{background:var(--red)}.revenue-stack span:last-child{background:#252932}
+.chart-note{font-size:11px;color:var(--muted);line-height:1.5;margin:13px 0 0;padding-top:11px;border-top:1px solid #f0f1f3}
+.executive-strip{background:#15171b;color:#fff;border-radius:14px;padding:18px 20px;margin:0 0 16px;display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:18px;align-items:center}
+.executive-strip .eyebrow{color:#ff6268}.exec-title{font-size:17px;font-weight:850;line-height:1.25}.exec-stat{border-left:1px solid #3c3f45;padding-left:16px}.exec-stat strong{display:block;font-size:22px;line-height:1.2}.exec-stat span{font-size:10px;color:#bfc3ca;text-transform:uppercase;letter-spacing:.5px}
+@media(max-width:850px){.chart-grid{grid-template-columns:1fr}.executive-strip{grid-template-columns:1fr 1fr}.exec-title{grid-column:1/-1}}
+@media(max-width:480px){.donut-wrap{flex-direction:column}.bar-item{grid-template-columns:92px 1fr 42px;font-size:11px}.funnel-row{grid-template-columns:112px 1fr 65px;font-size:11px}.executive-strip{padding:15px;gap:13px}.exec-stat{padding-left:10px}.exec-stat strong{font-size:19px}}
 @media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.three{grid-template-columns:1fr}.hero{align-items:flex-start;flex-direction:column}.top{padding:16px 20px}}
 @media(max-width:480px){.kpis{gap:9px}.card{padding:14px}.kpi-value{font-size:25px}.topright{font-size:10px}}
 @media print{body{background:#fff}.top{print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap{margin:15px auto}.actions{display:none}.card{box-shadow:none;break-inside:avoid}.two,.three{break-inside:avoid}}
@@ -35,7 +53,6 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
   <section class="hero">
     <div><div class="eyebrow">Reporte ejecutivo · Campaña publicitaria</div><h1>Promoción de pastillas de freno</h1><p class="sub">Periodo: 13 de noviembre al 31 de diciembre de 2026 · Objetivo: conseguir mensajes</p></div>
     <div class="actions">
-      <label class="filelabel">↑ Cargar archivo<input id="fileInput" type="file" accept=".xlsx,.xls,.csv,.json,.pdf,.docx"></label>
       <button class="secondary" onclick="window.print()">Imprimir / Guardar PDF</button>
     </div>
   </section>
@@ -46,6 +63,61 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
     <article class="card"><div class="accent"></div><div class="kpi-label">Consultas comerciales</div><div class="kpi-value" id="leads">70</div><div class="kpi-note">Reportadas por Ventas</div></article>
     <article class="card"><div class="accent"></div><div class="kpi-label">Servicios concretados</div><div class="kpi-value" id="sales">2</div><div class="kpi-note">Ambos clientes nuevos</div></article>
     <article class="card"><div class="accent"></div><div class="kpi-label">Conversión comercial</div><div class="kpi-value" id="conversion">2,86%</div><div class="kpi-note">2 ventas / 70 consultas</div></article>
+  </section>
+
+  <section class="executive-strip">
+    <div><div class="eyebrow">Lectura ejecutiva</div><div class="exec-title">La campaña generó demanda, pero el precio fue la principal barrera para convertirla en ventas.</div></div>
+    <div class="exec-stat"><strong>₡275.875</strong><span>Facturación total</span></div>
+    <div class="exec-stat"><strong>2,86%</strong><span>Conversión comercial</span></div>
+    <div class="exec-stat"><strong>₡300</strong><span>Costo por conversación</span></div>
+  </section>
+
+  <section class="chart-grid">
+    <article class="chart-card">
+      <div class="chart-head"><div><h2>¿Qué pasó con las consultas?</h2><div class="chart-sub">Distribución de las 70 consultas comerciales efectivas</div></div><span class="chart-pill">Resultado comercial</span></div>
+      <div class="donut-wrap">
+        <div class="donut"><div class="donut-center"><strong>70</strong><span>consultas</span></div></div>
+        <div class="legend">
+          <div class="legend-item"><i class="dot" style="background:#e31b23"></i><span>No concretaron por precio</span><b>62 · 88,6%</b></div>
+          <div class="legend-item"><i class="dot" style="background:#e5a83b"></i><span>Sin disponibilidad</span><b>4 · 5,7%</b></div>
+          <div class="legend-item"><i class="dot" style="background:#aab1ba"></i><span>Sin respuesta</span><b>2 · 2,9%</b></div>
+          <div class="legend-item"><i class="dot" style="background:#16834a"></i><span>Servicios concretados</span><b>2 · 2,9%</b></div>
+        </div>
+      </div>
+      <p class="chart-note">Los porcentajes se calculan sobre 70 consultas efectivas. La principal oportunidad de mejora está en la objeción de precio.</p>
+    </article>
+    <article class="chart-card">
+      <div class="chart-head"><div><h2>Embudo de captación</h2><div class="chart-sub">De la conversación inicial al servicio concretado</div></div><span class="chart-pill">Meta + Ventas</span></div>
+      <div class="funnel">
+        <div class="funnel-row"><span>Conversaciones</span><div class="funnel-track"><div class="funnel-fill" style="width:100%"></div></div><strong>118 · 100%</strong></div>
+        <div class="funnel-row"><span>Consultas efectivas</span><div class="funnel-track"><div class="funnel-fill" style="width:59.32%"></div></div><strong>70 · 59,3%</strong></div>
+        <div class="funnel-row"><span>Servicios concretados</span><div class="funnel-track"><div class="funnel-fill" style="width:1.695%"></div></div><strong>2 · 1,7%</strong></div>
+      </div>
+      <p class="chart-note">48 conversaciones no avanzaron después de solicitar la placa del vehículo. La conversión comercial sobre consultas efectivas fue de 2,86%.</p>
+    </article>
+  </section>
+
+  <section class="chart-grid">
+    <article class="chart-card">
+      <div class="chart-head"><div><h2>Distribución geográfica</h2><div class="chart-sub">Volumen mostrado en Meta Ads por provincia</div></div><span class="chart-pill">Audiencia</span></div>
+      <div class="bar-chart">
+        <div class="bar-item"><span>San José</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><strong>4.746</strong></div>
+        <div class="bar-item"><span>Heredia</span><div class="bar-track"><div class="bar-fill dark" style="width:66.4%"></div></div><strong>3.152</strong></div>
+        <div class="bar-item"><span>Alajuela</span><div class="bar-track"><div class="bar-fill blue" style="width:28.9%"></div></div><strong>1.370</strong></div>
+        <div class="bar-item"><span>Cartago</span><div class="bar-track"><div class="bar-fill gray" style="width:2%"></div></div><strong>93</strong></div>
+      </div>
+      <p class="chart-note">San José y Heredia concentraron los mayores volúmenes de audiencia registrados.</p>
+    </article>
+    <article class="chart-card">
+      <div class="chart-head"><div><h2>Ubicaciones de anuncios</h2><div class="chart-sub">Distribución de resultados por placement</div></div><span class="chart-pill">Meta Ads</span></div>
+      <div class="bar-chart">
+        <div class="bar-item"><span>Feed Facebook</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><strong>4.924</strong></div>
+        <div class="bar-item"><span>Facebook Reels</span><div class="bar-track"><div class="bar-fill dark" style="width:45.4%"></div></div><strong>2.237</strong></div>
+        <div class="bar-item"><span>Búsqueda Facebook</span><div class="bar-track"><div class="bar-fill blue" style="width:32.5%"></div></div><strong>1.599</strong></div>
+        <div class="bar-item"><span>Feed Instagram</span><div class="bar-track"><div class="bar-fill gray" style="width:19.9%"></div></div><strong>979</strong></div>
+      </div>
+      <p class="chart-note">El Feed de Facebook fue la ubicación con mayor volumen dentro de los datos capturados.</p>
+    </article>
   </section>
 
   <section class="grid two">
@@ -117,6 +189,26 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
     </article>
   </section>
 
+  <section class="chart-grid">
+    <article class="chart-card">
+      <div class="chart-head"><div><h2>Composición de la facturación</h2><div class="chart-sub">Participación de repuestos y mano de obra</div></div><span class="chart-pill">2 clientes nuevos</span></div>
+      <div class="revenue-stack"><span style="width:48.53%"></span><span style="width:51.47%"></span></div>
+      <div class="legend">
+        <div class="legend-item"><i class="dot" style="background:#e31b23"></i><span>Pastillas de freno</span><b>₡133.875 · 48,5%</b></div>
+        <div class="legend-item"><i class="dot" style="background:#252932"></i><span>Mano de obra</span><b>₡142.000 · 51,5%</b></div>
+      </div>
+      <p class="chart-note">Facturación total: ₡275.875. El gasto de compra de pastillas fue de ₡89.250; la diferencia no equivale a utilidad neta.</p>
+    </article>
+    <article class="chart-card">
+      <div class="chart-head"><div><h2>Inversión y retorno comercial</h2><div class="chart-sub">Lectura de los montos registrados</div></div><span class="chart-pill">Finanzas</span></div>
+      <div class="rowline"><span>Gasto publicitario capturado</span><b>₡35.423</b></div>
+      <div class="rowline"><span>Facturación total</span><b>₡275.875</b></div>
+      <div class="rowline"><span>Facturación / gasto publicitario</span><b>7,79×</b></div>
+      <div class="rowline"><span>Compra de pastillas</span><b>₡89.250</b></div>
+      <p class="chart-note">La relación facturación/gasto publicitario es descriptiva y no representa ROAS atribuible ni rentabilidad neta; no descuenta costos operativos ni valida atribución completa.</p>
+    </article>
+  </section>
+
   <section class="grid three">
     <article class="card"><h2 class="section-title">Audiencia geográfica</h2><div class="rowline"><span>San José</span><b>4.746</b></div><div class="rowline"><span>Heredia</span><b>3.152</b></div><div class="rowline"><span>Alajuela</span><b>1.370</b></div><div class="rowline"><span>Cartago</span><b>93</b></div><p class="muted" style="font-size:11px">Valores mostrados en la sección de lugares de Meta Ads.</p></article>
     <article class="card"><h2 class="section-title">Ubicaciones de anuncios</h2><div class="rowline"><span>Feed Facebook</span><b>4.924</b></div><div class="rowline"><span>Facebook Reels</span><b>2.237</b></div><div class="rowline"><span>Búsqueda Facebook</span><b>1.599</b></div><div class="rowline"><span>Feed Instagram</span><b>979</b></div></article>
@@ -144,52 +236,5 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
   <footer class="footer"><span><img src="assets/logo-nippon.webp" alt="NIPPON" style="height:24px;width:auto;vertical-align:middle;margin-right:8px">Informe de Marketing · Promoción de pastillas de freno</span><span>Documento de seguimiento interno · Datos suministrados por Meta Ads y Ventas</span></footer>
 </main>
 <script>
-const statusEl=document.getElementById('uploadStatus');
-const aliases={
- "conversaciones":"conversations","conversaciones iniciadas":"conversations","conversaciones con mensajes iniciadas":"conversations",
- "consultas":"leads","consultas comerciales":"leads","leads":"leads",
- "ventas":"sales","servicios concretados":"sales",
- "facturacion":"revenue","facturación":"revenue"
-};
-function norm(s){return String(s||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
-function applyData(obj){
- let updated=[];
- Object.entries(obj).forEach(([k,v])=>{
-  const key=aliases[norm(k)]||aliases[String(k).toLowerCase().trim()];
-  if(key && v!=='' && !isNaN(Number(String(v).replace(/[₡,\s]/g,'')))){
-   const n=Number(String(v).replace(/[₡,\s]/g,''));
-   if(key==='conversations'){document.getElementById('conversations').textContent=n.toLocaleString('es-CR');updated.push(k)}
-   if(key==='leads'){document.getElementById('leads').textContent=n.toLocaleString('es-CR');updated.push(k)}
-   if(key==='sales'){document.getElementById('sales').textContent=n.toLocaleString('es-CR');updated.push(k)}
-   if(key==='revenue'){document.querySelector('.bigmoney').textContent='₡'+n.toLocaleString('es-CR');updated.push(k)}
-  }
- });
- const l=Number(document.getElementById('leads').textContent.replace(/\./g,''))||70;
- const s=Number(document.getElementById('sales').textContent.replace(/\./g,''))||2;
- document.getElementById('conversion').textContent=(s/l*100).toFixed(2).replace('.',',')+'%';
- statusEl.textContent=updated.length?' · Actualizado: '+updated.join(', '):' · Archivo leído; no se encontraron campos reconocidos. Usá columnas Indicador y Valor.';
-}
-document.getElementById('fileInput').addEventListener('change',async e=>{
- const f=e.target.files[0];if(!f)return;
- const ext=f.name.split('.').pop().toLowerCase();
- try{
-  if(ext==='json'){applyData(JSON.parse(await f.text()));return}
-  if(ext==='csv'){
-   const rows=(await f.text()).split(/\r?\n/).map(x=>x.split(/[;,]/));
-   const obj={};rows.slice(1).forEach(r=>{if(r[0])obj[r[0]]=r[1]});applyData(obj);return;
-  }
-  if(ext==='xlsx'||ext==='xls'){
-   await loadScript('https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js');
-   const wb=XLSX.read(await f.arrayBuffer(),{type:'array'}),ws=wb.Sheets[wb.SheetNames[0]];
-   const rows=XLSX.utils.sheet_to_json(ws,{header:1});const obj={};
-   rows.slice(1).forEach(r=>{if(r[0]!=null)obj[r[0]]=r[1]});applyData(obj);return;
-  }
-  if(ext==='pdf'||ext==='docx'){
-   statusEl.textContent=' · Archivo recibido. Para evitar interpretar cifras incorrectamente, convertí los indicadores a Excel/CSV con columnas Indicador y Valor para actualizar el dashboard.';
-   return;
-  }
- }catch(err){statusEl.textContent=' · No se pudo leer el archivo: '+err.message}
-});
-function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
 </script>
 </body></html>
