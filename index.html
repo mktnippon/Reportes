@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIPPON | Informe de campaña - Pastillas de freno</title>
+<meta name="description" content="Dashboard ejecutivo de resultados de la promoción de pastillas de freno NIPPON.">
+<style>
+:root{--red:#e31b23;--ink:#15171b;--muted:#68707c;--line:#e7e9ed;--bg:#f4f5f7;--card:#fff;--green:#16834a;--amber:#b8750b;--blue:#2459a6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,Arial,Helvetica,sans-serif}
+.top{background:#111;color:#fff;border-bottom:5px solid var(--red);padding:20px max(22px,calc((100vw - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:27px;font-weight:900;font-style:italic;letter-spacing:-1.5px}.brand span{color:var(--red)}.brand small{display:block;font-size:9px;letter-spacing:2px;font-style:normal;font-weight:700;color:#bbb}
+.topright{text-align:right;font-size:12px;color:#c7c7c7}.topright strong{display:block;color:#fff;font-size:14px}
+.wrap{max-width:1180px;margin:28px auto;padding:0 20px 50px}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:22px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;color:var(--red);font-weight:800}.hero h1{font-size:clamp(26px,4vw,38px);line-height:1.12;margin:5px 0 8px;letter-spacing:-1.2px}.sub{color:var(--muted);margin:0}.actions{display:flex;gap:8px;flex-wrap:wrap}
+button,.filelabel{border:0;border-radius:8px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer}.primary{background:var(--red);color:#fff}.secondary{background:#fff;border:1px solid var(--line);color:#24272c}.filelabel{background:#fff;border:1px solid var(--line);display:inline-flex;align-items:center;gap:7px}.filelabel input{display:none}
+.notice{background:#fff8e9;border:1px solid #f1dfb8;border-radius:10px;padding:12px 15px;color:#684c1c;font-size:13px;margin:0 0 18px}
+.grid{display:grid;gap:14px}.kpis{grid-template-columns:repeat(4,1fr);margin-bottom:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:18px;box-shadow:0 2px 8px #1b253008}.kpi-label{color:var(--muted);font-size:12px;font-weight:700}.kpi-value{font-size:30px;font-weight:850;letter-spacing:-1px;margin:5px 0 1px}.kpi-note{font-size:11px;color:var(--muted)}.accent{height:3px;width:30px;background:var(--red);border-radius:4px;margin-bottom:12px}
+.two{grid-template-columns:1.05fr .95fr;margin-bottom:16px}.three{grid-template-columns:repeat(3,1fr);margin-bottom:16px}.section-title{font-size:16px;font-weight:850;margin:0 0 14px}.muted{color:var(--muted)}.rowline{display:flex;justify-content:space-between;gap:12px;margin:12px 0 6px;font-size:13px}.track{height:10px;background:#edf0f3;border-radius:20px;overflow:hidden}.fill{height:100%;border-radius:20px;background:var(--red)}.fill.green{background:var(--green)}.fill.blue{background:var(--blue)}.fill.gray{background:#9aa2ad}.fill.amber{background:#d69a2d}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px;padding:9px 8px;border-bottom:1px solid var(--line)}td{padding:11px 8px;border-bottom:1px solid #f0f1f3}td:last-child,th:last-child{text-align:right;font-weight:750}.total td{font-weight:850;border-top:1px solid var(--line);border-bottom:0}
+.bigmoney{font-size:34px;font-weight:900;letter-spacing:-1px}.tag{display:inline-block;background:#fcebed;color:#b21d25;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:800}.insight{border-left:3px solid var(--red);padding:2px 0 2px 13px;margin:12px 0;color:#333;font-size:13px}
+.footer{border-top:1px solid var(--line);padding-top:15px;margin-top:20px;color:#8a9099;font-size:11px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.upload-status{font-size:12px;color:var(--muted);margin-top:8px}
+@media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.three{grid-template-columns:1fr}.hero{align-items:flex-start;flex-direction:column}.top{padding:16px 20px}}
+@media(max-width:480px){.kpis{gap:9px}.card{padding:14px}.kpi-value{font-size:25px}.topright{font-size:10px}}
+@media print{body{background:#fff}.top{print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap{margin:15px auto}.actions,.notice .dismiss{display:none}.card{box-shadow:none;break-inside:avoid}.two,.three{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="assets/logo-nippon-white.webp" alt="NIPPON Products & Service" style="display:block;width:min(230px,42vw);height:auto;max-height:62px;object-fit:contain;object-position:left center"></div>
+  <div class="topright"><strong>INFORME DE MARKETING</strong>Promoción de pastillas de freno · 2026</div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div><div class="eyebrow">Reporte ejecutivo · Campaña publicitaria</div><h1>Promoción de pastillas de freno</h1><p class="sub">Periodo: 13 de noviembre al 31 de diciembre de 2026 · Objetivo: conseguir mensajes</p></div>
+    <div class="actions">
+      <label class="filelabel">↑ Cargar archivo<input id="fileInput" type="file" accept=".xlsx,.xls,.csv,.json,.pdf,.docx"></label>
+      <button class="secondary" onclick="window.print()">Imprimir / Guardar PDF</button>
+    </div>
+  </section>
+  <div class="notice"><strong>Nota de actualización:</strong> este dashboard contiene los datos iniciales confirmados. Para actualizarlo, cargá un Excel o CSV con columnas <b>Indicador</b> y <b>Valor</b>, o un JSON con los mismos nombres de campo. PDF y Word se aceptan para lectura de texto, pero para actualización automática se recomienda la plantilla Excel/CSV. <span id="uploadStatus" class="upload-status"></span></div>
+
+  <section class="grid kpis">
+    <article class="card"><div class="accent"></div><div class="kpi-label">Conversaciones iniciadas</div><div class="kpi-value" id="conversations">118</div><div class="kpi-note">Registro de Meta Ads</div></article>
+    <article class="card"><div class="accent"></div><div class="kpi-label">Consultas comerciales</div><div class="kpi-value" id="leads">70</div><div class="kpi-note">Reportadas por Ventas</div></article>
+    <article class="card"><div class="accent"></div><div class="kpi-label">Servicios concretados</div><div class="kpi-value" id="sales">2</div><div class="kpi-note">Ambos clientes nuevos</div></article>
+    <article class="card"><div class="accent"></div><div class="kpi-label">Conversión comercial</div><div class="kpi-value" id="conversion">2,86%</div><div class="kpi-note">2 ventas / 70 consultas</div></article>
+  </section>
+
+  <section class="grid two">
+    <article class="card">
+      <h2 class="section-title">Rendimiento de Meta Ads</h2>
+      <div class="grid" style="grid-template-columns:repeat(2,1fr);gap:18px">
+        <div><div class="kpi-label">Visualizaciones</div><div class="kpi-value">22.742</div></div>
+        <div><div class="kpi-label">Personas alcanzadas</div><div class="kpi-value">8.587</div></div>
+        <div><div class="kpi-label">Interacciones</div><div class="kpi-value">345</div></div>
+        <div><div class="kpi-label">Clics en enlace</div><div class="kpi-value">300</div></div>
+      </div>
+      <div class="insight">Meta registró 118 conversaciones iniciadas, con un costo promedio reportado de ₡300 por conversación.</div>
+    </article>
+    <article class="card">
+      <h2 class="section-title">Inversión publicitaria</h2>
+      <div class="kpi-label">Gasto acumulado en la captura</div><div class="bigmoney">₡35.423</div>
+      <div class="rowline"><span>Presupuesto diario configurado</span><b>₡1.340</b></div>
+      <div class="rowline"><span>Duración configurada</span><b>48 días</b></div>
+      <div class="rowline"><span>Estado mostrado</span><span class="tag">Activa en captura</span></div>
+      <div class="muted" style="font-size:11px;margin-top:12px">El gasto es el acumulado visible en la captura de Meta Ads; no se interpreta como presupuesto total final.</div>
+    </article>
+  </section>
+
+  <section class="grid two">
+    <article class="card">
+      <h2 class="section-title">Embudo de atención comercial</h2>
+      <div class="rowline"><span>Conversaciones iniciadas</span><b>118 · 100%</b></div><div class="track"><div class="fill blue" style="width:100%"></div></div>
+      <div class="rowline"><span>No respondieron tras solicitar placa</span><b>48 · 40,68%</b></div><div class="track"><div class="fill gray" style="width:40.68%"></div></div>
+      <div class="rowline"><span>Consultas comerciales efectivas</span><b>70 · 59,32%</b></div><div class="track"><div class="fill" style="width:59.32%"></div></div>
+      <div class="rowline"><span>Servicios concretados</span><b>2 · 2,86% de consultas</b></div><div class="track"><div class="fill green" style="width:2.86%"></div></div>
+    </article>
+    <article class="card">
+      <h2 class="section-title">Origen de las consultas efectivas</h2>
+      <div class="rowline"><span>WhatsApp</span><b>68 · 97,14%</b></div><div class="track"><div class="fill green" style="width:97.14%"></div></div>
+      <div class="rowline"><span>Facebook</span><b>2 · 2,86%</b></div><div class="track"><div class="fill blue" style="width:2.86%"></div></div>
+      <div class="insight">WhatsApp concentró la mayor parte de las consultas comerciales reportadas por Ventas.</div>
+    </article>
+  </section>
+
+  <section class="grid two">
+    <article class="card">
+      <h2 class="section-title">Motivos de no concreción</h2>
+      <div class="rowline"><span>Precio</span><b>62 · 91,18%</b></div><div class="track"><div class="fill" style="width:91.18%"></div></div>
+      <div class="rowline"><span>Sin disponibilidad hasta enero</span><b>4 · 5,88%</b></div><div class="track"><div class="fill amber" style="width:5.88%"></div></div>
+      <div class="rowline"><span>No respondieron</span><b>2 · 2,94%</b></div><div class="track"><div class="fill gray" style="width:2.94%"></div></div>
+      <p class="muted" style="font-size:11px;margin-top:14px">Porcentajes calculados sobre las 68 consultas que no concretaron.</p>
+    </article>
+    <article class="card">
+      <h2 class="section-title">Montos pagados por pastillas</h2>
+      <table><tbody>
+        <tr><td>Servicios concretados</td><td>2</td></tr>
+        <tr><td>Clientes nuevos</td><td>2 (100%)</td></tr>
+        <tr><td>Cliente 1 · Monto pagado</td><td>₡68.625</td></tr>
+        <tr><td>Cliente 2 · Monto pagado</td><td>₡65.250</td></tr>
+        <tr class="total"><td>Total pagado por pastillas</td><td>₡133.875</td></tr>
+      </tbody></table>
+      <div class="insight">La campaña incorporó dos clientes nuevos. Los montos reportados por la venta de pastillas suman ₡133.875.</div>
+    </article>
+  </section>
+
+  <section class="grid three">
+    <article class="card"><h2 class="section-title">Audiencia geográfica</h2><div class="rowline"><span>San José</span><b>4.746</b></div><div class="rowline"><span>Heredia</span><b>3.152</b></div><div class="rowline"><span>Alajuela</span><b>1.370</b></div><div class="rowline"><span>Cartago</span><b>93</b></div><p class="muted" style="font-size:11px">Valores mostrados en la sección de lugares de Meta Ads.</p></article>
+    <article class="card"><h2 class="section-title">Ubicaciones de anuncios</h2><div class="rowline"><span>Feed Facebook</span><b>4.924</b></div><div class="rowline"><span>Facebook Reels</span><b>2.237</b></div><div class="rowline"><span>Búsqueda Facebook</span><b>1.599</b></div><div class="rowline"><span>Feed Instagram</span><b>979</b></div></article>
+    <article class="card"><h2 class="section-title">Oferta publicada</h2><div class="bigmoney" style="color:var(--red)">25%</div><b>de descuento</b><p class="muted" style="font-size:13px">En pastillas de freno GRC Ultra. Válido hasta el 31 de diciembre de 2026, sujeto a restricciones y disponibilidad por modelo.</p></article>
+  </section>
+
+  <section class="grid two">
+    <article class="card"><h2 class="section-title">Análisis y conclusiones</h2>
+      <div class="insight"><b>Alcance y captación:</b> la campaña generó 118 conversaciones y 70 consultas comerciales efectivas.</div>
+      <div class="insight"><b>Fuga en el primer contacto:</b> 48 personas no respondieron después de solicitarles la placa del vehículo.</div>
+      <div class="insight"><b>Barrera comercial:</b> el precio fue el motivo más frecuente de no concreción (62 de 68 casos).</div>
+      <div class="insight"><b>Disponibilidad:</b> cuatro oportunidades quedaron condicionadas por falta de existencias hasta enero.</div>
+      <div class="insight"><b>Captación de clientes:</b> las dos ventas concretadas correspondieron a clientes nuevos.</div>
+    </article>
+    <article class="card"><h2 class="section-title">Recomendaciones</h2>
+      <ol style="padding-left:19px;margin:0;font-size:13px">
+        <li style="margin:0 0 10px">Revisar la propuesta de valor y explicar claramente qué incluye el descuento y qué conceptos no incluye.</li>
+        <li style="margin:0 0 10px">Optimizar el primer mensaje de WhatsApp para explicar por qué se solicita la placa y facilitar que el cliente continúe.</li>
+        <li style="margin:0 0 10px">Dar seguimiento a quienes no responden después de la solicitud de placa.</li>
+        <li style="margin:0 0 10px">Coordinar inventario antes de impulsar promociones de productos específicos.</li>
+        <li style="margin:0 0 10px">Contactar a los clientes que compraron para medir satisfacción y fomentar su fidelización.</li>
+      </ol>
+    </article>
+  </section>
+  <footer class="footer"><span><img src="assets/logo-nippon.webp" alt="NIPPON" style="height:24px;width:auto;vertical-align:middle;margin-right:8px">Informe de Marketing · Promoción de pastillas de freno</span><span>Documento de seguimiento interno · Datos suministrados por Meta Ads y Ventas</span></footer>
+</main>
+<script>
+const statusEl=document.getElementById('uploadStatus');
+const aliases={
+ "conversaciones":"conversations","conversaciones iniciadas":"conversations","conversaciones con mensajes iniciadas":"conversations",
+ "consultas":"leads","consultas comerciales":"leads","leads":"leads",
+ "ventas":"sales","servicios concretados":"sales",
+ "facturacion":"revenue","facturación":"revenue"
+};
+function norm(s){return String(s||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function applyData(obj){
+ let updated=[];
+ Object.entries(obj).forEach(([k,v])=>{
+  const key=aliases[norm(k)]||aliases[String(k).toLowerCase().trim()];
+  if(key && v!=='' && !isNaN(Number(String(v).replace(/[₡,\s]/g,'')))){
+   const n=Number(String(v).replace(/[₡,\s]/g,''));
+   if(key==='conversations'){document.getElementById('conversations').textContent=n.toLocaleString('es-CR');updated.push(k)}
+   if(key==='leads'){document.getElementById('leads').textContent=n.toLocaleString('es-CR');updated.push(k)}
+   if(key==='sales'){document.getElementById('sales').textContent=n.toLocaleString('es-CR');updated.push(k)}
+   if(key==='revenue'){document.querySelector('.bigmoney').textContent='₡'+n.toLocaleString('es-CR');updated.push(k)}
+  }
+ });
+ const l=Number(document.getElementById('leads').textContent.replace(/\./g,''))||70;
+ const s=Number(document.getElementById('sales').textContent.replace(/\./g,''))||2;
+ document.getElementById('conversion').textContent=(s/l*100).toFixed(2).replace('.',',')+'%';
+ statusEl.textContent=updated.length?' · Actualizado: '+updated.join(', '):' · Archivo leído; no se encontraron campos reconocidos. Usá columnas Indicador y Valor.';
+}
+document.getElementById('fileInput').addEventListener('change',async e=>{
+ const f=e.target.files[0];if(!f)return;
+ const ext=f.name.split('.').pop().toLowerCase();
+ try{
+  if(ext==='json'){applyData(JSON.parse(await f.text()));return}
+  if(ext==='csv'){
+   const rows=(await f.text()).split(/\r?\n/).map(x=>x.split(/[;,]/));
+   const obj={};rows.slice(1).forEach(r=>{if(r[0])obj[r[0]]=r[1]});applyData(obj);return;
+  }
+  if(ext==='xlsx'||ext==='xls'){
+   await loadScript('https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js');
+   const wb=XLSX.read(await f.arrayBuffer(),{type:'array'}),ws=wb.Sheets[wb.SheetNames[0]];
+   const rows=XLSX.utils.sheet_to_json(ws,{header:1});const obj={};
+   rows.slice(1).forEach(r=>{if(r[0]!=null)obj[r[0]]=r[1]});applyData(obj);return;
+  }
+  if(ext==='pdf'||ext==='docx'){
+   statusEl.textContent=' · Archivo recibido. Para evitar interpretar cifras incorrectamente, convertí los indicadores a Excel/CSV con columnas Indicador y Valor para actualizar el dashboard.';
+   return;
+  }
+ }catch(err){statusEl.textContent=' · No se pudo leer el archivo: '+err.message}
+});
+function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
+</script>
+</body></html>
